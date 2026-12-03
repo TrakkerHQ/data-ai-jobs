@@ -1,236 +1,5 @@
 [
   {
-    "id": 18534448,
-    "company_display": "Apple",
-    "title": "Finance Data Analyst Intern (6-month Full-time)",
-    "location": "Singapore",
-    "url": "https://jobs.apple.com/en-us/details/200692415/finance-data-analyst-intern-6-month-full-time?team=CORSV",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-02T03:49:25.001000+00:00",
-    "date_discovered": "2026-11-02T04:03:08.672327+00:00"
-  },
-  {
-    "id": 18534519,
-    "company_display": "Ge",
-    "title": "Artificial Intelligence Intern",
-    "location": "Remote",
-    "url": "https://geaerospace.wd5.myworkdayjobs.com/en-US/GE_ExternalSite/job/Remote/Artificial-Intelligence-Intern_R5042291-1",
-    "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-11-02T04:13:30.412783+00:00",
-    "date_discovered": "2026-11-02T04:13:32.028689+00:00"
-  },
-  {
-    "id": 18535260,
-    "company_display": "Sia Partners",
-    "title": "Final year internship - Data Scientist & AI Consultant",
-    "location": "Paris, IDF",
-    "url": "https://jobs.smartrecruiters.com/Sia/744000159070239-final-year-internship-data-scientist-ai-consultant",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-02T08:21:12.227000+00:00",
-    "date_discovered": "2026-11-02T09:02:52.103916+00:00"
-  },
-  {
-    "id": 18535313,
-    "company_display": "PwC",
-    "title": "Intern - Assurance (Data CoE) (March 2027 Intake)",
-    "location": "Kuala Lumpur",
-    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Kuala-Lumpur/Intern---Assurance--Data-CoE---March-2027-Intake-_771803WD",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-02T09:01:45.762676+00:00",
-    "date_discovered": "2026-11-02T09:09:08.566897+00:00"
-  },
-  {
-    "id": 18536431,
-    "company_display": "Qube",
-    "title": "2027 - Internship, Business Data Analytics",
-    "location": "London",
-    "url": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-02T13:51:41+00:00",
-    "date_discovered": "2026-11-02T14:06:35.667213+00:00"
-  },
-  {
-    "id": 18536433,
-    "company_display": "Meta",
-    "title": "Research Scientist Intern, AI Core Machine Learning (MSc)",
-    "location": "Paris, France",
-    "url": "https://www.metacareers.com/profile/job_details/1126525590244595/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-02T14:05:13+00:00",
-    "date_discovered": "2026-11-02T14:08:31.018614+00:00"
-  },
-  {
-    "id": 18536494,
-    "company_display": "Qualcomm",
-    "title": "FY27 Intern - ML Compiler Research Intern - 6 months, Strasbourg, France",
-    "location": "Strasbourg, France",
-    "url": "https://careers.qualcomm.com/careers/job/446721901932",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-02T14:15:42.981085+00:00"
-  },
-  {
-    "id": 18536617,
-    "company_display": "Accenture",
-    "title": "\u00ad\u00adData & AI \u2013 Data Science/ML Engineering Graduation Internship",
-    "location": "Amsterdam",
-    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Amsterdam/XMLNAME---Data---AI---Data-Science-ML-Engineering-Graduation-Internship-_R00368686",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-02T14:42:41.042541+00:00",
-    "date_discovered": "2026-11-02T14:43:52.880217+00:00"
-  },
-  {
-    "id": 18536619,
-    "company_display": "Accenture",
-    "title": "Data & AI \u2013 Strategy Internship",
-    "location": "Amsterdam",
-    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Amsterdam/Data---AI---Strategy-Internship-_R00368382",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-02T14:42:56.756637+00:00",
-    "date_discovered": "2026-11-02T14:43:52.913999+00:00"
-  },
-  {
-    "id": 18536765,
-    "company_display": "Snc",
-    "title": "Data Science Intern (Summer 2027)",
-    "location": "Sparks, NV",
-    "url": "https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Sparks-NV/Data-Science-Intern--Summer-2027-_R0031257",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-02T14:50:36.976057+00:00",
-    "date_discovered": "2026-11-02T14:50:39.524972+00:00"
-  },
-  {
-    "id": 18537112,
-    "company_display": "Booz Allen Hamilton",
-    "title": "University - 2027 Summer Games Data Scientist Intern - Royal Oak, MI",
-    "location": "Detroit, MI",
-    "url": "https://bah.wd1.myworkdayjobs.com/en-US/BAH_Jobs/job/Detroit-MI/University---2027-Summer-Games-Data-Scientist-Intern---Royal-Oak--MI_R0252783",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-02T16:12:10.971885+00:00",
-    "date_discovered": "2026-11-02T16:12:15.487149+00:00"
-  },
-  {
-    "id": 18537292,
-    "company_display": "Mit-Lincoln-Laboratory",
-    "title": "Summer Research Program Intern 2027, Tactical Defense Systems (Group 10-08)",
-    "location": "Lexington, MA",
-    "url": "https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027%2C-Tactical-Defense-Systems-%28Group-10-08%29-MA-02420/1446803200/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-02T16:44:36.801582+00:00"
-  },
-  {
-    "id": 18537932,
-    "company_display": "Stepstone-Group",
-    "title": "2026-207 Data Monitoring Junior Analyst",
-    "location": "Beijing",
-    "url": "https://www.stepstonegroup.com/current-opportunities/?gh_jid=8346536",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-02T18:31:56+00:00",
-    "date_discovered": "2026-11-02T18:37:04.702932+00:00"
-  },
-  {
-    "id": 18538359,
-    "company_display": "PACCAR",
-    "title": "2027 Summer Internship: Resident Engineering Product Data Management",
-    "location": "Denton",
-    "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Resident-Engineering-Product-Data-Management-TX-76205-7864/1453564033/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-02T19:43:13.657306+00:00"
-  },
-  {
-    "id": 18538365,
-    "company_display": "PACCAR",
-    "title": "2027 Summer Internship: Sales Administration Data Analyst - Greenhouse Gas",
-    "location": "Denton",
-    "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Sales-Administration-Data-Analyst-Greenhouse-Gas-TX-76205-7864/1453564433/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-02T19:43:13.885161+00:00"
-  },
-  {
-    "id": 18538512,
-    "company_display": "PACCAR",
-    "title": "2027 Summer Internship: Materials Systems",
-    "location": "Denton",
-    "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Materials-Systems-TX-76205-7864/1453566333/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-02T20:13:12.591570+00:00"
-  },
-  {
-    "id": 18538681,
-    "company_display": "PACCAR",
-    "title": "2027 Summer Internship: AI-Driven Vehicle Definition",
-    "location": "Denton",
-    "url": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-AI-Driven-Vehicle-Definition-TX-76205-7864/1453573733/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-02T20:42:42.587558+00:00"
-  },
-  {
-    "id": 18538811,
-    "company_display": "Divergent",
-    "title": "Summer 2027 Production Business Intelligence Intern",
-    "location": "Torrance, California, USA",
-    "url": "https://job-boards.greenhouse.io/divergent/jobs/5393537008",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-02T20:54:23+00:00",
-    "date_discovered": "2026-11-02T21:05:55.231344+00:00"
-  },
-  {
-    "id": 18538862,
-    "company_display": "Merck",
-    "title": "2027 Future Talent Program - Translational Genome Analytics - Co-op",
-    "location": "USA - California - San Diego (Science Park Road); USA - Massachusetts - Boston (MA Parcel B Laboratory); USA - REMOTE - REMOTE; USA - California - South San Francisco (Grand Ave); USA - Massachusetts - Cambridge (320 Bent Street)",
-    "url": "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---California---San-Diego-Science-Park-Road/XMLNAME-2027-Future-Talent-Program---Translational-Genome-Analytics---Co-op_R424008",
-    "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-11-02T21:16:19.736249+00:00",
-    "date_discovered": "2026-11-02T21:16:23.304510+00:00"
-  },
-  {
-    "id": 18538863,
-    "company_display": "Merck",
-    "title": "2027 Future Talent Program - Patient Data Learning - Co-op",
-    "location": "USA - Massachusetts - Cambridge (320 Bent Street)",
-    "url": "https://msd.wd5.myworkdayjobs.com/en-US/searchjobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Patient-Data-Learning---Co-op_R424526",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-02T21:16:19.754108+00:00",
-    "date_discovered": "2026-11-02T21:16:23.395656+00:00"
-  },
-  {
-    "id": 18538930,
-    "company_display": "Samsung-Semiconductor",
-    "title": "Intern, AI Application Engineer",
-    "location": "Folsom, California, USA",
-    "url": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-02T21:31:06+00:00",
-    "date_discovered": "2026-11-02T21:36:26.195409+00:00"
-  },
-  {
     "id": 18538954,
     "company_display": "Colgate-Palmolive",
     "title": "Data Migration and Analytics Intern",
@@ -240,39 +9,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-11-02T21:43:12.956097+00:00"
-  },
-  {
-    "id": 18539152,
-    "company_display": "Merck",
-    "title": "2027 Future Talent Program - Patient Data Learning - Co-op",
-    "location": "Cambridge, Massachusetts, USA",
-    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---Massachusetts---Cambridge-320-Bent-Street/XMLNAME-2027-Future-Talent-Program---Patient-Data-Learning---Co-op_R424526/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-02T00:00:00+00:00",
-    "date_discovered": "2026-11-02T22:15:14.380298+00:00"
-  },
-  {
-    "id": 18539285,
-    "company_display": "Merck",
-    "title": "2027 Future Talent Program - Translational Genome Analytics - Co-op",
-    "location": "San Diego, California, USA",
-    "url": "https://msd.wd5.myworkdayjobs.com/en-US/SearchJobs/job/USA---California---San-Diego-Science-Park-Road/XMLNAME-2027-Future-Talent-Program---Translational-Genome-Analytics---Co-op_R424008/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-02T00:00:00+00:00",
-    "date_discovered": "2026-11-02T22:45:06.609803+00:00"
-  },
-  {
-    "id": 18539664,
-    "company_display": "American Express",
-    "title": "Campus Undergraduate Summer Internship Program - 2027 AI Engineer, Enterprise Technology Services- Toronto, Ontario, CN",
-    "location": "Toronto, ON, Canada",
-    "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26016035",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-02T00:00:00+00:00",
-    "date_discovered": "2026-11-03T00:10:30.083844+00:00"
   },
   {
     "id": 18540069,
@@ -3608,6 +3344,17 @@
     "date_discovered": "2026-11-20T18:19:43.183469+00:00"
   },
   {
+    "id": 18640006,
+    "company_display": "Carrier",
+    "title": "Digital Technology Intern - Summer",
+    "location": "CAF77: CCS - CIB, 13995 Pasteur Boulevard, Palm Beach Gardens, FL, 33418 USA; CAG24: Atlanta Digital Hub, 3350 Riverwood Parkway, Atlanta, GA, 30339 USA",
+    "url": "https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/CAF77-CCS---CIB-13995-Pasteur-Boulevard-Palm-Beach-Gardens-FL-33418-USA/Digital-Technology-Intern---Summer_30222631",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-20T19:15:25.194091+00:00",
+    "date_discovered": "2026-11-20T19:15:26.737591+00:00"
+  },
+  {
     "id": 18640007,
     "company_display": "Merck",
     "title": "2027 Future Talent Program - Data, AI, and Genome Sciences, Precision Genetics - Co-op",
@@ -3749,6 +3496,17 @@
     "country": "remote",
     "updated_at": "2026-11-23T09:04:26.499617+00:00",
     "date_discovered": "2026-11-23T09:06:43.024383+00:00"
+  },
+  {
+    "id": 18649304,
+    "company_display": "Danaher",
+    "title": "Supply Chain & Logistics Analytics Intern",
+    "location": "Woodlands, Singapore",
+    "url": "https://danaher.wd1.myworkdayjobs.com/DanaherJobs/job/Woodlands-Singapore/Supply-Chain---Logistics-Analytics-Intern_R1323436/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-23T00:00:00+00:00",
+    "date_discovered": "2026-11-23T09:11:18.652956+00:00"
   },
   {
     "id": 18649495,
@@ -3925,17 +3683,6 @@
     "country": "us",
     "updated_at": "2026-11-24T00:00:26.095000+00:00",
     "date_discovered": "2026-11-24T00:07:30.078132+00:00"
-  },
-  {
-    "id": 18655637,
-    "company_display": "Genentech",
-    "title": "2027 Summer Intern - Service Data and Analytics",
-    "location": "Indianapolis",
-    "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Indianapolis/XMLNAME-2027-Summer-Intern---Service-Data-and-Analytics_202611-129686",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T03:42:02.287897+00:00",
-    "date_discovered": "2026-11-24T03:42:43.549087+00:00"
   },
   {
     "id": 18656611,
@@ -4730,28 +4477,6 @@
     "date_discovered": "2026-11-30T17:06:52.156753+00:00"
   },
   {
-    "id": 18692698,
-    "company_display": "Cisco",
-    "title": "Data Engineer I (Intern) - United States",
-    "location": "RTP, North Carolina, USA",
-    "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/RTP-North-Carolina-US/Data-Engineer-I--Intern----United-States_2030131",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-30T17:44:48.638380+00:00",
-    "date_discovered": "2026-11-30T17:44:49.523858+00:00"
-  },
-  {
-    "id": 18692871,
-    "company_display": "Cisco",
-    "title": "Data Engineer I (Intern) - United States",
-    "location": "Research Triangle Park, North Carolina, USA",
-    "url": "https://cisco.wd5.myworkdayjobs.com/Cisco_Careers/job/RTP-North-Carolina-US/Data-Engineer-I--Intern----United-States_2030131/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-30T00:00:00+00:00",
-    "date_discovered": "2026-11-30T18:14:41.080896+00:00"
-  },
-  {
     "id": 18692894,
     "company_display": "Bmo",
     "title": "Global Markets Technical Summer Analyst 2028 Internship - New York",
@@ -4783,17 +4508,6 @@
     "country": "us",
     "updated_at": "2026-11-30T00:00:00+00:00",
     "date_discovered": "2026-11-30T19:10:56.802647+00:00"
-  },
-  {
-    "id": 18693188,
-    "company_display": "Meta",
-    "title": "Business Analytics, Intern",
-    "location": "Sunnyvale, CA",
-    "url": "https://www.metacareers.com/profile/job_details/1848532899621521/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-30T19:05:11+00:00",
-    "date_discovered": "2026-11-30T19:12:10.769569+00:00"
   },
   {
     "id": 18693296,
@@ -4917,17 +4631,6 @@
     "date_discovered": "2026-12-01T05:13:01.734941+00:00"
   },
   {
-    "id": 18696598,
-    "company_display": "Applied Materials",
-    "title": "Summer 2027 Business Intelligence Analyst Intern- Master's (Santa Clara, CA)",
-    "location": "Santa Clara, CA",
-    "url": "https://careers.appliedmaterials.com/careers/job/790318333289",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T05:13:01.739762+00:00"
-  },
-  {
     "id": 18696599,
     "company_display": "Applied Materials",
     "title": "Summer 2027 Data Analyst Intern- Bachelor's (Santa Clara, CA)",
@@ -4937,28 +4640,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-01T05:13:01.744073+00:00"
-  },
-  {
-    "id": 18696675,
-    "company_display": "Lockheed Martin",
-    "title": "Research Engineer Intern",
-    "location": "Palo Alto, CA",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996478246927",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T05:16:48.717438+00:00"
-  },
-  {
-    "id": 18696737,
-    "company_display": "Lockheed Martin",
-    "title": "Systems Engineer (Integrated Vehicle Health Management) - Intern",
-    "location": "Fort Worth, TX",
-    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477262749",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T05:16:48.947294+00:00"
   },
   {
     "id": 18696964,
@@ -5269,17 +4950,6 @@
     "date_discovered": "2026-12-01T06:14:49.488001+00:00"
   },
   {
-    "id": 18697176,
-    "company_display": "Ericsson",
-    "title": "AI intern",
-    "location": "Stockholm, Sweden",
-    "url": "https://ericsson.eightfold.ai/careers/job/563121777546788",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T06:14:49.491489+00:00"
-  },
-  {
     "id": 18697350,
     "company_display": "ABB",
     "title": "Research interns (thesis work)",
@@ -5311,17 +4981,6 @@
     "country": "international",
     "updated_at": "2026-12-01T08:01:24.083325+00:00",
     "date_discovered": "2026-12-01T08:08:26.827280+00:00"
-  },
-  {
-    "id": 18697492,
-    "company_display": "Eli Lilly",
-    "title": "Intern - External Manufacturing Technology",
-    "location": "IN: Lilly Bengaluru",
-    "url": "https://lilly.wd115.myworkdayjobs.com/en-US/CMP/job/IN-Lilly-Bengaluru/Intern---External-Manufacturing-Technology_R-114679-1",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-01T08:10:06.087851+00:00",
-    "date_discovered": "2026-12-01T08:10:22.226820+00:00"
   },
   {
     "id": 18697602,
@@ -5610,15 +5269,15 @@
     "date_discovered": "2026-12-01T21:46:34.209674+00:00"
   },
   {
-    "id": 18702026,
-    "company_display": "Centene",
-    "title": "Data Analyst Undergraduate Summer Intern",
-    "location": "Remote-MO",
-    "url": "https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/Undergraduate-Summer-Intern_1667793-1",
+    "id": 18701960,
+    "company_display": "NVIDIA",
+    "title": "Deep Learning Applied Research Intern \u2013 Summer 2027",
+    "location": "Canada, Toronto",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Applied-Research-Intern---Summer-2027_JR2029214",
     "skill_level": "intern",
-    "country": "remote",
-    "updated_at": "2026-12-01T22:18:30.595723+00:00",
-    "date_discovered": "2026-12-01T22:18:32.331741+00:00"
+    "country": "international",
+    "updated_at": "2026-12-01T22:09:15.135674+00:00",
+    "date_discovered": "2026-12-01T22:12:33.576068+00:00"
   },
   {
     "id": 18702691,
@@ -5841,17 +5500,6 @@
     "date_discovered": "2026-12-02T15:12:37.684767+00:00"
   },
   {
-    "id": 18706551,
-    "company_display": "Hp",
-    "title": "AI Transformation & Automation Intern",
-    "location": "Sofia, Bulgaria",
-    "url": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Sofia-Sofia-Bulgaria/AI-Transformation---Automation-Intern_UNI4363-1",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-02T16:14:37.607354+00:00",
-    "date_discovered": "2026-12-02T16:14:40.866881+00:00"
-  },
-  {
     "id": 18706641,
     "company_display": "Ericsson",
     "title": "Cybersecurity Intern",
@@ -5905,5 +5553,445 @@
     "country": "us",
     "updated_at": "2026-12-02T17:18:57.812485+00:00",
     "date_discovered": "2026-12-02T17:18:58.552361+00:00"
+  },
+  {
+    "id": 18707061,
+    "company_display": "Microsoft",
+    "title": "Research Intern - Mind Gliders",
+    "location": "USA, Washington, Redmond; United States, Massachusetts, Cambridge",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557109739",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-02T17:48:07.613418+00:00"
+  },
+  {
+    "id": 18707066,
+    "company_display": "Microsoft",
+    "title": "Research Intern - AI-Assisted Hardware Design and Security",
+    "location": "USA, Washington, Redmond",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113289",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-02T17:48:08.917133+00:00"
+  },
+  {
+    "id": 18707067,
+    "company_display": "Microsoft",
+    "title": "Research Intern - Crypto Agility for Hardware Root of Trust",
+    "location": "USA, Washington, Redmond",
+    "url": "https://apply.careers.microsoft.com/careers/job/1970393557113294",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-02T17:48:09.006264+00:00"
+  },
+  {
+    "id": 18707106,
+    "company_display": "PrizePicks",
+    "title": "Data Science Internship - Spring 2027",
+    "location": "Atlanta, GA preferred, Remote",
+    "url": "https://prizepicks.com/position?gh_jid=8209421003",
+    "skill_level": "intern",
+    "country": "remote",
+    "updated_at": "2026-12-02T17:41:03+00:00",
+    "date_discovered": "2026-12-02T18:06:57.459331+00:00"
+  },
+  {
+    "id": 18707621,
+    "company_display": "Atlassian",
+    "title": "Financial Data Analyst Intern, 2027 Summer U.S.",
+    "location": "San Francisco - United States - San Francisco, California 94104 United States",
+    "url": "https://careers-americas.icims.com/jobs/27403/financial-data-analyst-intern%2c-2027-summer-u.s./job",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-02T19:04:00+00:00",
+    "date_discovered": "2026-12-02T19:40:16.619293+00:00"
+  },
+  {
+    "id": 18707672,
+    "company_display": "KLA",
+    "title": "Computer Vision / Algorithm Engineering Intern",
+    "location": "Milpitas, CA",
+    "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Milpitas-CA/Computer-Vision---Algorithm-Engineering-Intern_2643019",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-02T19:43:58.672359+00:00",
+    "date_discovered": "2026-12-02T19:44:10.922441+00:00"
+  },
+  {
+    "id": 18707838,
+    "company_display": "Bxp",
+    "title": "IT Data Services Co-Op",
+    "location": "Boston, MA, USA",
+    "url": "https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/26192",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-02T00:00:00+00:00",
+    "date_discovered": "2026-12-02T20:13:02.965769+00:00"
+  },
+  {
+    "id": 18707911,
+    "company_display": "Adobe",
+    "title": "2027 University Graduate - Research Scientist/Engineer",
+    "location": "San Francisco",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Francisco/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173600",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-02T20:17:58.969064+00:00",
+    "date_discovered": "2026-12-02T20:18:00.426137+00:00"
+  },
+  {
+    "id": 18707957,
+    "company_display": "Lockheed Martin",
+    "title": "AI Research Engineer Intern",
+    "location": "Virtual Three, MI",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477477483",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-02T20:21:21.582761+00:00"
+  },
+  {
+    "id": 18708364,
+    "company_display": "Qualcomm",
+    "title": "FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months)",
+    "location": "Markham, Ontario, Canada",
+    "url": "https://careers.qualcomm.com/careers/job/446722470696",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-02T21:44:31.347307+00:00"
+  },
+  {
+    "id": 18708457,
+    "company_display": "Rivian",
+    "title": "Data Engineering Intern - AI & Analytics (May/June - December 2027)",
+    "location": "Palo Alto, California",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-02T21:37:32.018000+00:00",
+    "date_discovered": "2026-12-02T22:06:03.607918+00:00"
+  },
+  {
+    "id": 18708503,
+    "company_display": "W.R. Berkley",
+    "title": "Data Science Intern",
+    "location": "Midwest Employers Casualty",
+    "url": "https://careers-berkley.icims.com/jobs/15835/data-science-intern/job",
+    "skill_level": "intern",
+    "country": null,
+    "updated_at": null,
+    "date_discovered": "2026-12-02T22:10:58.992511+00:00"
+  },
+  {
+    "id": 18708512,
+    "company_display": "TE Connectivity",
+    "title": "ADM Pricing Automation & AI (INTERN)",
+    "location": "MIDDLETOWN",
+    "url": "https://careers.te.com/job/MIDDLETOWN-ADM-Pricing-Automation-&-AI-%28INTERN%29-PA-17057-3144/1455391500/",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-02T22:13:07.515517+00:00"
+  },
+  {
+    "id": 18708598,
+    "company_display": "Adobe",
+    "title": "2027 University Graduate - Research Scientist/Engineer",
+    "location": "San Jose",
+    "url": "https://adobe.wd5.myworkdayjobs.com/en-US/external_experienced/job/San-Jose/XMLNAME-2027-University-Graduate---Research-Scientist-Engineer_R173589",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": "2026-12-02T22:18:28.994979+00:00",
+    "date_discovered": "2026-12-02T22:18:29.962371+00:00"
+  },
+  {
+    "id": 18708621,
+    "company_display": "TikTok",
+    "title": "AI Data Strategy Program Manager - Graduate (TikTok AI Data Service and Operations) - 2027 Start",
+    "location": "San Jose, California",
+    "url": "https://lifeattiktok.com/search/7714311398222809397",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-02T22:37:39.586539+00:00"
+  },
+  {
+    "id": 18708622,
+    "company_display": "Tapestry",
+    "title": "Data Analyst Intern",
+    "location": "Jacksonville, Florida, USA (Jacksonville)",
+    "url": "https://tapestry.wd108.myworkdayjobs.com/en-US/Tapestry_Careers/job/Jacksonville-Florida-USA-Jacksonville/Data-Analyst-Intern_JR23950",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-02T22:36:58.144546+00:00",
+    "date_discovered": "2026-12-02T22:37:44.516159+00:00"
+  },
+  {
+    "id": 18708924,
+    "company_display": "Modernatx",
+    "title": "Maintenance & Operations (M&O) Co-Op - Software Focus",
+    "location": "Norwood, Massachusetts; Drug Manufacturing",
+    "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Norwood-Massachusetts/Maintenance---Operations--M-O--Co-Op---Software-Focus_R20036",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-02T23:17:44.895559+00:00",
+    "date_discovered": "2026-12-02T23:17:45.456913+00:00"
+  },
+  {
+    "id": 18709073,
+    "company_display": "Sierra Space",
+    "title": "2027 Summer Internship - IT (Infrastructure, Analytics, AI)",
+    "location": "Louisville, CO; Centennial, CO",
+    "url": "https://sierraspace.wd1.myworkdayjobs.com/en-US/Sierra_Space_External_Career_Site/job/Louisville-CO/XMLNAME-2027-Summer-Internship---IT--Infrastructure--Analytics--AI-_R26622-1",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-02T23:47:38.104995+00:00",
+    "date_discovered": "2026-12-02T23:47:38.995270+00:00"
+  },
+  {
+    "id": 18709574,
+    "company_display": "Rivian",
+    "title": "Data Engineering Intern - AI & Analytics (Summer 2027)",
+    "location": "Toronto, Ontario",
+    "url": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-03T01:07:08.728000+00:00",
+    "date_discovered": "2026-12-03T01:36:09.083178+00:00"
+  },
+  {
+    "id": 18709679,
+    "company_display": "Keysight",
+    "title": "Customer Master Data Associate",
+    "location": "Penang, Malaysia",
+    "url": "https://globalcareers-keysight.icims.com/jobs/58237/login",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-03T01:43:00+00:00",
+    "date_discovered": "2026-12-03T01:45:26.885279+00:00"
+  },
+  {
+    "id": 18710602,
+    "company_display": "Genentech",
+    "title": "2027 Summer Intern - AI for Drug Discovery (AIDD)",
+    "location": "New York City",
+    "url": "https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/New-York-City/XMLNAME-2027-Summer-Intern---AI-for-Drug-Discovery--AIDD-_202611-130703-1",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T05:05:47.039524+00:00",
+    "date_discovered": "2026-12-03T05:07:49.241820+00:00"
+  },
+  {
+    "id": 18710823,
+    "company_display": "PayPal",
+    "title": "PaaS AI Infrastructure & Agents Intern",
+    "location": "Beijing, China",
+    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/Beijing-China/PaaS-AI-Infrastructure---Agents-Intern_R0138820",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-03T06:11:44.001178+00:00",
+    "date_discovered": "2026-12-03T06:11:45.502328+00:00"
+  },
+  {
+    "id": 18710876,
+    "company_display": "TikTok",
+    "title": "AI Data Labeling Operations - Project Intern (TikTok AI Data Service and Operations) - 2027 Start",
+    "location": "Singapore",
+    "url": "https://lifeattiktok.com/search/7714959547191314741",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-03T07:02:44.103913+00:00"
+  },
+  {
+    "id": 18711193,
+    "company_display": "Motional",
+    "title": "Machine Learning Intern, Perception (End-to-end)",
+    "location": "Singapore, Central",
+    "url": "https://motional.com/open-positions/?gh_jid=8223062003#/8223062003",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-03T08:14:46+00:00",
+    "date_discovered": "2026-12-03T09:01:34.417234+00:00"
+  },
+  {
+    "id": 18711369,
+    "company_display": "Synopsys",
+    "title": "Model Context Protocol for AI-Driven Sensor Simulation Internship",
+    "location": "BIOT, France",
+    "url": "https://synopsys.avature.net/careers/JobDetail/Model-Context-Protocol-for-AI-Driven-Sensor-Simulation-Internship-19898/19898?businessTitle=Model+Context+Protocol+for+AI-Driven+Sensor+Simulation+Internship",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-03T10:04:34.175848+00:00"
+  },
+  {
+    "id": 18712153,
+    "company_display": "Amazon",
+    "title": "Data Engineer Intern",
+    "location": "Tel Aviv-Yafo, Tel Aviv, ISR",
+    "url": "https://www.amazon.jobs/en/jobs/10619929/data-engineer-intern",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-03T13:17:14.934293+00:00"
+  },
+  {
+    "id": 18712555,
+    "company_display": "Sas-Institute",
+    "title": "CareerStart@SAS 2027 - Technical Intern",
+    "location": "Warsaw, Poland",
+    "url": "https://global-sas.icims.com/jobs/43407/careerstart%40sas-2027---technical-intern/job",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-03T14:41:05.371188+00:00"
+  },
+  {
+    "id": 18712741,
+    "company_display": "Accenture",
+    "title": "Data & AI Internship Program (She/He/They)",
+    "location": "Warsaw",
+    "url": "https://accenture.wd103.myworkdayjobs.com/en-US/AccentureCareers/job/Warsaw/Data---AI-Internship-Program--She-He-They-_R00377934",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-03T15:12:16.602345+00:00",
+    "date_discovered": "2026-12-03T15:13:05.199907+00:00"
+  },
+  {
+    "id": 18712883,
+    "company_display": "Johnson Controls",
+    "title": "Digital Engineering Intern",
+    "location": "New Freedom-Pennsylvania-United States of America",
+    "url": "https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/New-Freedom-Pennsylvania-United-States-of-America/Digital-Engineering-Intern_WD30286512",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T15:37:28.406870+00:00",
+    "date_discovered": "2026-12-03T15:41:33.000555+00:00"
+  },
+  {
+    "id": 18713319,
+    "company_display": "Cambridgeassociates",
+    "title": "Data Science & AI Engineer Internship Program",
+    "location": "Boston",
+    "url": "https://cambridgeassociates.wd5.myworkdayjobs.com/en-US/Handshake/job/Boston/Data-Science---AI-Engineer-Internship-Program_JR0000493",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T16:48:46.596847+00:00",
+    "date_discovered": "2026-12-03T16:48:47.122789+00:00"
+  },
+  {
+    "id": 18713327,
+    "company_display": "Oshkosh",
+    "title": "Supply Chain Data Analytics Intern (Year Round)",
+    "location": "Greenville, Wisconsin, USA",
+    "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Greenville-Wisconsin-United-States/Intelligent-Supply-Chain-Intern--Year-Round-_R49907/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T00:00:00+00:00",
+    "date_discovered": "2026-12-03T16:48:52.516636+00:00"
+  },
+  {
+    "id": 18713336,
+    "company_display": "Maximus",
+    "title": "2027 Summer Future of Work Intern \u2013 AI & Technology",
+    "location": "Posted 30-Nov-2026 \u2022 Job ID #45229",
+    "url": "https://maximus.avature.net/careers/Job-Description/2027-Summer-Future-of-Work-Intern-AI-Technology-Remote-USA-Remote/45229",
+    "skill_level": "intern",
+    "country": null,
+    "updated_at": null,
+    "date_discovered": "2026-12-03T17:10:02.871033+00:00"
+  },
+  {
+    "id": 18713399,
+    "company_display": "Palo Alto Networks",
+    "title": "Security Researcher Intern (Idira Labs)",
+    "location": "Office - Israel - Petach Tikva",
+    "url": "https://paloaltonetworks.wd5.myworkdayjobs.com/en-US/panwexternalcareers/job/Office---Israel---Petach-Tikva/Security-Researcher-Intern--Idira-Labs-_JR-024760",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-03T17:14:03.838006+00:00",
+    "date_discovered": "2026-12-03T17:14:11.283644+00:00"
+  },
+  {
+    "id": 18713829,
+    "company_display": "Lockheed Martin",
+    "title": "AI/ Supply Chain Intelligence Intern",
+    "location": "Virtual Four, MI",
+    "url": "https://lockheedmartin.eightfold.ai/careers/job/996477452684",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-03T18:20:15.945391+00:00"
+  },
+  {
+    "id": 18713836,
+    "company_display": "GE Vernova",
+    "title": "GE Vernova SCS Functional Advisory AVR Analyst Intern",
+    "location": "Atlanta",
+    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Atlanta/GE-Vernova-SCS-Functional-Advisory-AVR-Analyst-Intern_R5056511-2",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T18:36:39.951717+00:00",
+    "date_discovered": "2026-12-03T18:40:14.179637+00:00"
+  },
+  {
+    "id": 18714224,
+    "company_display": "T-Mobile",
+    "title": "Summer 2027 Data Science Internship",
+    "location": "Frisco, Texas; Overland Park, Kansas",
+    "url": "https://tmobile.wd1.myworkdayjobs.com/en-US/External/job/Frisco-Texas/Summer-2027-Data-Science-Internship_REQ384028",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T19:38:45.937433+00:00",
+    "date_discovered": "2026-12-03T19:40:54.331416+00:00"
+  },
+  {
+    "id": 18714312,
+    "company_display": "Centene",
+    "title": "2027 Health Equity Data Analyst Intern (Undergraduate)",
+    "location": "Remote-MO",
+    "url": "https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-MO/XMLNAME-2027-Health-Equity-Data-Analyst-Intern--Undergraduate-_1667864-1",
+    "skill_level": "intern",
+    "country": "remote",
+    "updated_at": "2026-12-03T19:47:30.577019+00:00",
+    "date_discovered": "2026-12-03T19:47:31.204159+00:00"
+  },
+  {
+    "id": 18714466,
+    "company_display": "Zs-Associates",
+    "title": "Business Technology Solutions Analyst I - Market Research",
+    "location": "Ciudad Autonoma de Buenos Aires, Argentina",
+    "url": "https://arcareers-zs.icims.com/jobs/91446/login",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-03T19:49:00+00:00",
+    "date_discovered": "2026-12-03T20:15:22.752830+00:00"
+  },
+  {
+    "id": 18714859,
+    "company_display": "Zebra",
+    "title": "2027 Summer Internship (US) \u2013 WLAN Engineer, Mobile Computing",
+    "location": "Holtsville, New York",
+    "url": "https://zebra.wd501.myworkdayjobs.com/en-US/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----WLAN-Engineer--Mobile-Computing_JR103933",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T21:18:02.219041+00:00",
+    "date_discovered": "2026-12-03T21:18:03.016576+00:00"
+  },
+  {
+    "id": 18714918,
+    "company_display": "Cme-Group",
+    "title": "Data & Analytics Intern - Summer 2027",
+    "location": "Chicago - 20 S. Wacker",
+    "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Chicago---20-S-Wacker/Data---Analytics-Intern---Summer-2027_35094",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-03T21:19:34.089698+00:00",
+    "date_discovered": "2026-12-03T21:19:34.624877+00:00"
   }
 ]
