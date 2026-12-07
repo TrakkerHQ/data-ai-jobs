@@ -1,247 +1,5 @@
 [
   {
-    "id": 18553767,
-    "company_display": "Edelman",
-    "title": "Data & Analytics Intern",
-    "location": "Singapore",
-    "url": "https://djeholdings.wd5.myworkdayjobs.com/en-US/ZenoCareers/job/Singapore/Data---Analytics-Intern_JR103736",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-05T03:49:09.013793+00:00",
-    "date_discovered": "2026-11-05T03:49:09.626841+00:00"
-  },
-  {
-    "id": 18553945,
-    "company_display": "PayPal",
-    "title": "Machine Learning Engineer Intern - Summer 2027",
-    "location": "San Jose, CA, USA",
-    "url": "https://paypal.eightfold.ai/careers?domain=paypal.com&trackApplicationStatus=true&profile_type=candidate&customredirect=1&next=/careerhub/my/jobs/applications&query=intern&start=0&location=United States&pid=274922983149&sort_by=relevance&filter_include_remote=1&filter_include_relocation=0",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T04:25:00+00:00",
-    "date_discovered": "2026-11-05T04:25:27.408742+00:00"
-  },
-  {
-    "id": 18554118,
-    "company_display": "TikTok",
-    "title": "Data Product Project Intern (TikTok Platform Responsibility) - 2026 Start",
-    "location": "Singapore",
-    "url": "https://lifeattiktok.com/search/7704211967934449973",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T06:05:10.900866+00:00"
-  },
-  {
-    "id": 18554599,
-    "company_display": "PayPal",
-    "title": "Data Scientist Intern - Summer 2027",
-    "location": "San Jose, California, USA",
-    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T08:12:49.822945+00:00",
-    "date_discovered": "2026-11-05T08:12:52.297701+00:00"
-  },
-  {
-    "id": 18554600,
-    "company_display": "PayPal",
-    "title": "Machine Learning Engineer Intern - Summer 2027",
-    "location": "San Jose, California, USA",
-    "url": "https://paypal.wd1.myworkdayjobs.com/en-US/jobs/job/San-Jose-California-United-States-of-America/Machine-Learning-Engineer-Intern---Summer-2027_R0138581",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T08:12:49.825795+00:00",
-    "date_discovered": "2026-11-05T08:12:52.304826+00:00"
-  },
-  {
-    "id": 18554822,
-    "company_display": "Genentech",
-    "title": "Business Partner Master Data Intern",
-    "location": "Budapest",
-    "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Budapest/Business-Partner-Master-Data-Intern_202611-128280",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-05T10:07:58.082968+00:00",
-    "date_discovered": "2026-11-05T10:08:08.547989+00:00"
-  },
-  {
-    "id": 18556542,
-    "company_display": "Constellation-Brands",
-    "title": "Intern, AI Innovation",
-    "location": "Rochester, New York; Chicago, Illinois",
-    "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--AI-Innovation_R-41656",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T15:50:18.656359+00:00",
-    "date_discovered": "2026-11-05T15:50:19.521195+00:00"
-  },
-  {
-    "id": 18556574,
-    "company_display": "Walmart",
-    "title": "(USA) Summer 2027 Corporate Intern: Last Mile Delivery Data Science Intern",
-    "location": "(USA) J Street Offices, Suite #2 AR BENTONVILLE Home Office",
-    "url": "https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-J-Street-Offices-Suite-2-AR-BENTONVILLE-Home-Office/XMLNAME--USA--Summer-2027-Corporate-Intern---Last-Mile-Delivery-Data-Science-Intern_R-2686828",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T16:10:45.430581+00:00",
-    "date_discovered": "2026-11-05T16:12:25.532970+00:00"
-  },
-  {
-    "id": 18556623,
-    "company_display": "Cardinal Health",
-    "title": "Data & Analytics Early Career Development Program (Embark)",
-    "location": "OH-Dublin-Cardinal Place",
-    "url": "https://cardinalhealth.wd1.myworkdayjobs.com/en-US/EXT/job/OH-Dublin-Cardinal-Place/Data---Analytics-Early-Career-Development-Program--Embark-_20190569",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-05T16:17:30.414734+00:00",
-    "date_discovered": "2026-11-05T16:17:31.159143+00:00"
-  },
-  {
-    "id": 18556800,
-    "company_display": "Regalrexnord",
-    "title": "Strategic Pricing and Analytics Summer Intern",
-    "location": "Milwaukee, Wisconsin, USA",
-    "url": "https://regalrexnord.wd1.myworkdayjobs.com/en-US/Careers/job/Milwaukee-Wisconsin-United-States/Strategic-Pricing-and-Analytics-Summer-Intern_R26_04973-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T16:48:10.897875+00:00",
-    "date_discovered": "2026-11-05T16:48:13.770683+00:00"
-  },
-  {
-    "id": 18557017,
-    "company_display": "Apple",
-    "title": "Cellular Baseband Security Research Intern",
-    "location": "France",
-    "url": "https://jobs.apple.com/en-us/details/200693660/cellular-baseband-security-research-intern?team=SFTWR",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-05T17:15:44.655000+00:00",
-    "date_discovered": "2026-11-05T17:36:51.310245+00:00"
-  },
-  {
-    "id": 18557018,
-    "company_display": "Moodys",
-    "title": "Data Finance Operations Intern",
-    "location": "Heredia, Provincia de Heredia",
-    "url": "https://careers.moodys.com/en/job/heredia/data-finance-operations-intern/49841/102902517248",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T17:38:35.086096+00:00"
-  },
-  {
-    "id": 18557019,
-    "company_display": "Amgen",
-    "title": "Data & Analytics Intern",
-    "location": "Breda, North Brabant",
-    "url": "https://careers.amgen.com/en/job/breda/data-and-analytics-intern/87/102901403888",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T17:40:11.935694+00:00"
-  },
-  {
-    "id": 18557353,
-    "company_display": "Rolls-Royce",
-    "title": "Enterprise AI & Automation \u2013 Summer Intern",
-    "location": "Novi",
-    "url": "https://rollsroyce.wd3.myworkdayjobs.com/en-US/Intern_Graduate/job/Novi/Enterprise-AI---Automation---Summer-Intern_JR6162881",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T18:20:42.512058+00:00",
-    "date_discovered": "2026-11-05T18:20:43.291666+00:00"
-  },
-  {
-    "id": 18557711,
-    "company_display": "AstraZeneca",
-    "title": "Manufacturing Digital and AI Intern",
-    "location": "US - Gaithersburg - MD",
-    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Gaithersburg---MD/Manufacturing-Digital-and-AI-Intern_R-263647",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-05T19:41:50.346791+00:00",
-    "date_discovered": "2026-11-05T19:43:27.132915+00:00"
-  },
-  {
-    "id": 18557923,
-    "company_display": "Celestica",
-    "title": "Student Intern, HealthTech - Product Data Management and Material Pricing",
-    "location": "Toronto",
-    "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-HealthTech-Product-Data-Management-and-Material-Pricing-ON/1454920933/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T20:13:59.793119+00:00"
-  },
-  {
-    "id": 18558425,
-    "company_display": "Arm",
-    "title": "AI Applications Team - Internship",
-    "location": "Budapest, Hungary",
-    "url": "https://careers.arm.com/job/budapest/ai-applications-team-internship/33099/102906971312",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-05T21:39:03.068059+00:00"
-  },
-  {
-    "id": 18559247,
-    "company_display": "Zoox",
-    "title": "Information Technology & Applications Intern [Summer 2027]",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/f35b2447-360f-4945-8ae8-16870e8d7558",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T00:05:32.693261+00:00"
-  },
-  {
-    "id": 18559720,
-    "company_display": "Apple",
-    "title": "Apple Finance Intern (GBS R2R) - Shanghai",
-    "location": "China",
-    "url": "https://jobs.apple.com/en-us/details/200691508/apple-finance-intern-gbs-r2r-shanghai?team=STDNT",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-06T01:34:21.839000+00:00",
-    "date_discovered": "2026-11-06T01:37:07.964074+00:00"
-  },
-  {
-    "id": 18559721,
-    "company_display": "Moodys",
-    "title": "Applied AI & Analytics Summer Intern",
-    "location": "Newark, CA",
-    "url": "https://careers.moodys.com/en/job/newark/applied-ai-and-analytics-summer-intern/49841/102920026464",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T01:38:39.031793+00:00"
-  },
-  {
-    "id": 18559722,
-    "company_display": "Moodys",
-    "title": "Model And Software Specialist Summer Intern",
-    "location": "London, England",
-    "url": "https://careers.moodys.com/en/job/london/model-and-software-specialist-summer-intern/49841/102920026480",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-06T01:38:39.047260+00:00"
-  },
-  {
-    "id": 18560056,
-    "company_display": "NVIDIA",
-    "title": "Research and Engineering Intern, Agentic Systems Intelligence \u2013 Summer 2027",
-    "location": "USA, CA, Santa Clara; US, TX, Austin; US, WA, Redmond",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-and-Engineering-Intern--Agentic-Systems-Intelligence---Summer-2027_JR2028260",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-06T02:39:37.758065+00:00",
-    "date_discovered": "2026-11-06T02:41:53.483646+00:00"
-  },
-  {
     "id": 18560534,
     "company_display": "PwC",
     "title": "Data Analytics Intern",
@@ -3674,6 +3432,17 @@
     "date_discovered": "2026-11-26T12:44:39.417117+00:00"
   },
   {
+    "id": 18671890,
+    "company_display": "Aon",
+    "title": "Junior Business Partner (Studentermedhj\u00e6lper) til AI, data og digital forretningsudvikling",
+    "location": "Copenhagen, Denmark",
+    "url": "https://english-careers-aon.icims.com/jobs/112083/login",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-11-26T12:12:00+00:00",
+    "date_discovered": "2026-11-26T13:15:56.471594+00:00"
+  },
+  {
     "id": 18672605,
     "company_display": "Eli Lilly",
     "title": "Customer Insights & Analytics Intern",
@@ -4136,17 +3905,6 @@
     "date_discovered": "2026-12-01T05:13:01.744073+00:00"
   },
   {
-    "id": 18696964,
-    "company_display": "Infineon",
-    "title": "Internship - AI / IT",
-    "location": "Melaka",
-    "url": "https://jobs.infineon.com/careers/job/563808972255106",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T06:10:41.479767+00:00"
-  },
-  {
     "id": 18696983,
     "company_display": "Infineon",
     "title": "Internship - Test Data Analytics",
@@ -4576,17 +4334,6 @@
     "date_discovered": "2026-12-01T14:44:40.238405+00:00"
   },
   {
-    "id": 18699554,
-    "company_display": "Verizon",
-    "title": "Verizon Consumer Group: Marketing Technology Engineering Summer 2027 Internship",
-    "location": "Basking Ridge, New Jersey",
-    "url": "https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--Marketing-Technology-Engineering-Summer-2027-Internship_R-1104284",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-01T15:43:36.398258+00:00",
-    "date_discovered": "2026-12-01T15:43:40.850829+00:00"
-  },
-  {
     "id": 18699574,
     "company_display": "State Street",
     "title": "State Street Enterprise Risk Management - Interest Rate Risk Internship - Summer 2027",
@@ -4662,17 +4409,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-01T17:10:30.872010+00:00"
-  },
-  {
-    "id": 18700285,
-    "company_display": "Synopsys",
-    "title": "Summer 2027: AI Engineering Intern",
-    "location": "Sunnyvale",
-    "url": "https://synopsys.avature.net/careers/JobDetail/Intern-Technical-Engineering-19905/19905?businessTitle=Summer+2027%3A+AI+Engineering+Intern",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-01T17:40:16.615899+00:00"
   },
   {
     "id": 18701276,
@@ -5883,5 +5619,27 @@
     "country": "us",
     "updated_at": "2026-12-05T02:09:01.819773+00:00",
     "date_discovered": "2026-12-05T02:11:53.044671+00:00"
+  },
+  {
+    "id": 18727713,
+    "company_display": "AstraZeneca",
+    "title": "Research and Development (R&D) Graduate programme \u2013 Data Sciences & AI Graduate",
+    "location": "Sweden - Gothenburg",
+    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/Sweden---Gothenburg/Research-and-Development--R-D--Graduate-programme---Data-Sciences---AI-Graduate_R-265447",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-06T23:41:12.255818+00:00",
+    "date_discovered": "2026-12-06T23:42:17.149824+00:00"
+  },
+  {
+    "id": 18727810,
+    "company_display": "Amgen",
+    "title": "Undergrad Intern \u2013 CPSO AI-Enabled Staff Allocation (Summer 2027)",
+    "location": "Washington D.C., DC",
+    "url": "https://careers.amgen.com/en/job/washington-d-c/undergrad-intern-cpso-ai-enabled-staff-allocation-summer-2027/87/104279029696",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-07T01:10:00.460291+00:00"
   }
 ]
