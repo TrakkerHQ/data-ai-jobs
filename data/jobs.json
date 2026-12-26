@@ -1,192 +1,5 @@
 [
   {
-    "id": 18656611,
-    "company_display": "Synopsys",
-    "title": "Materials Data Intern \u2013 Year in Industry",
-    "location": "Not specified",
-    "url": "https://synopsys.avature.net/careers/JobDetail/Materials-Data-Intern-Year-in-Industry-19801/19801?businessTitle=Materials+Data+Intern+%E2%80%93+Year+in+Industry",
-    "skill_level": "intern",
-    "country": null,
-    "updated_at": null,
-    "date_discovered": "2026-11-24T09:04:50.818622+00:00"
-  },
-  {
-    "id": 18657154,
-    "company_display": "Edelman",
-    "title": "Research Intern",
-    "location": "Hong Kong",
-    "url": "https://djeholdings.wd5.myworkdayjobs.com/en-US/edelman-careers-E200/job/Hong-Kong/Research-Intern_JR103949",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-24T11:14:01.700556+00:00",
-    "date_discovered": "2026-11-24T11:14:07.393236+00:00"
-  },
-  {
-    "id": 18657528,
-    "company_display": "Mistral",
-    "title": "AI Scientist - Physics Models (Internship, Masters or Phd)",
-    "location": "Paris",
-    "url": "https://jobs.ashbyhq.com/mistral.ai/36f5f453-92c1-4f55-ac2a-bcfad5ffe2d2",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-24T12:47:53.134000+00:00",
-    "date_discovered": "2026-11-24T13:07:08.331147+00:00"
-  },
-  {
-    "id": 18657529,
-    "company_display": "Mistral",
-    "title": "AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)",
-    "location": "Paris",
-    "url": "https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-24T12:51:44.962000+00:00",
-    "date_discovered": "2026-11-24T13:07:08.359607+00:00"
-  },
-  {
-    "id": 18657889,
-    "company_display": "GE Vernova",
-    "title": "GE Vernova Engineering Automation Internship - Summer 2027",
-    "location": "Charleroi USA",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Charleroi-USA/GE-Vernova-Engineering-Automation-Internship---Summer-2027_R5059697-2",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T14:06:37.737048+00:00",
-    "date_discovered": "2026-11-24T14:10:12.923406+00:00"
-  },
-  {
-    "id": 18657890,
-    "company_display": "GE Vernova",
-    "title": "GE Vernova MES Implementation & Manufacturing Data Internship - Summer 2027",
-    "location": "Charleroi USA",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Charleroi-USA/GE-Vernova-MES-Implementation---Manufacturing-Data-Internship---Summer-2027_R5059700-2",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T14:06:37.843633+00:00",
-    "date_discovered": "2026-11-24T14:10:12.952294+00:00"
-  },
-  {
-    "id": 18657892,
-    "company_display": "Sanofi",
-    "title": "Data Visualization & Process Tooling Intern",
-    "location": "Location:Ghent, Belgium",
-    "url": "https://jobs.sanofi.com/en/job/ghent/data-visualization-and-process-tooling-intern/2649/47196210496",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T14:10:14.483753+00:00"
-  },
-  {
-    "id": 18658039,
-    "company_display": "Modernatx",
-    "title": "2027 Co-Op, mRNA Design Engineering",
-    "location": "Cambridge, Massachusetts; Clinical Development",
-    "url": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--mRNA-Design-Engineering_R20129",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T14:18:24.259588+00:00",
-    "date_discovered": "2026-11-24T14:18:25.266167+00:00"
-  },
-  {
-    "id": 18658111,
-    "company_display": "GE Vernova",
-    "title": "GE Vernova Manufacturing Systems & SAP Integration Internship - Summer 2027",
-    "location": "Charleroi USA",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Charleroi-USA/GE-Vernova-Manufacturing-Systems---SAP-Integration-Internship---Summer-2027_R5059709-2",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T14:36:44.459029+00:00",
-    "date_discovered": "2026-11-24T14:40:40.326128+00:00"
-  },
-  {
-    "id": 18658494,
-    "company_display": "AstraZeneca",
-    "title": "Summer 2027 Laboratory Automation Intern, Advanced Robotics and Data Orchestration",
-    "location": "US - New Haven - CT",
-    "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Alexion/job/US---New-Haven---CT/Summer-2027-Laboratory-Automation-Intern--Advanced-Robotics-and-Data-Orchestration_R-264990",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T15:41:41.871949+00:00",
-    "date_discovered": "2026-11-24T15:41:48.595053+00:00"
-  },
-  {
-    "id": 18658734,
-    "company_display": "STMicroelectronics",
-    "title": "PFE Internship 2027- STM32 Cube Configuration and code generation test automation using AI",
-    "location": "Tunis, Tunisia",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738114",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T16:12:45.877616+00:00"
-  },
-  {
-    "id": 18658739,
-    "company_display": "STMicroelectronics",
-    "title": "PFE Internship 2027- Automatic Framework to validate Tools AI connectors & associated skills",
-    "location": "Tunis, Tunisia",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738124",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T16:12:45.977788+00:00"
-  },
-  {
-    "id": 18658740,
-    "company_display": "STMicroelectronics",
-    "title": "PFE Internship 2027- Automatic Validation of the STM32Cube Programmer GUI Multi-Languages using AI technologies",
-    "location": "Tunis, Tunisia",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173738125",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T16:12:46.017309+00:00"
-  },
-  {
-    "id": 18658920,
-    "company_display": "STMicroelectronics",
-    "title": "PFE Internship 2027- Benchmarking Framework for AI Solution Evaluation",
-    "location": "Tunis, Tunisia",
-    "url": "https://stmicroelectronics.eightfold.ai/careers/job/563637173737267",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T16:42:36.032548+00:00"
-  },
-  {
-    "id": 18658930,
-    "company_display": "PwC",
-    "title": "(Associate) Cyber Security, Digital Forensic and eDiscovery Examiner",
-    "location": "Z\u00fcrich",
-    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Zrich/XMLNAME--Associate--Cyber-Security--Digital-Forensic-and-eDiscovery-Examiner_775336WD",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-24T16:36:23.247256+00:00",
-    "date_discovered": "2026-11-24T16:43:46.085269+00:00"
-  },
-  {
-    "id": 18659220,
-    "company_display": "Formfactor",
-    "title": "Intern, Quality Systems, Analytics & Compliance",
-    "location": "Beaverton, OR",
-    "url": "https://formfactor.wd1.myworkdayjobs.com/en-US/FFI-Careers/job/Beaverton-OR/Intern--Quality-Systems--Analytics---Compliance_JR101372",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T17:19:36.061166+00:00",
-    "date_discovered": "2026-11-24T17:19:36.795366+00:00"
-  },
-  {
-    "id": 18660046,
-    "company_display": "Lam Research",
-    "title": "Data Analyst 1",
-    "location": "US-CA-Fremont (1003)",
-    "url": "https://lamresearch.eightfold.ai/careers/job/1099557128576",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-24T19:44:03.872264+00:00"
-  },
-  {
     "id": 18663816,
     "company_display": "Ingram Micro",
     "title": "Master Data Internship (Full-time)",
@@ -198,28 +11,6 @@
     "date_discovered": "2026-11-25T08:14:41.091760+00:00"
   },
   {
-    "id": 18663972,
-    "company_display": "Thermofisher",
-    "title": "Intern, Computational / Data Scientist for Transmission Electron Microscopy (Materials Science)",
-    "location": "Eindhoven, Netherlands",
-    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Eindhoven-Netherlands/Computational---Data-Scientist-for-Transmission-Electron-Microscopy--Materials-Science-_R-01374080/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-25T00:00:00+00:00",
-    "date_discovered": "2026-11-25T09:13:56.578369+00:00"
-  },
-  {
-    "id": 18664016,
-    "company_display": "Nokia",
-    "title": "Student Intern - Data Viz & UX",
-    "location": "South Africa",
-    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40388",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-25T00:00:00+00:00",
-    "date_discovered": "2026-11-25T10:03:29.608299+00:00"
-  },
-  {
     "id": 18664195,
     "company_display": "KRAFTON",
     "title": "2027 \ud06c\ub798\ud504\ud1a4 AI FELLOWSHIP PROGRAM \ubaa8\uc9d1",
@@ -229,17 +20,6 @@
     "country": "international",
     "updated_at": "2026-11-25T10:52:21+00:00",
     "date_discovered": "2026-11-25T11:01:13.214882+00:00"
-  },
-  {
-    "id": 18664198,
-    "company_display": "Nokia",
-    "title": "Student Intern \u2013 AI and Innovation",
-    "location": "South Africa",
-    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40392",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-25T00:00:00+00:00",
-    "date_discovered": "2026-11-25T11:04:12.634003+00:00"
   },
   {
     "id": 18664902,
@@ -372,17 +152,6 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-11-25T21:05:27.547683+00:00"
-  },
-  {
-    "id": 18667805,
-    "company_display": "Texas Instruments",
-    "title": "Web Marketing Intern - Digital Experience Analytics",
-    "location": "Dallas, TX, USA",
-    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020507",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-25T00:00:00+00:00",
-    "date_discovered": "2026-11-25T21:40:32.188195+00:00"
   },
   {
     "id": 18668840,
@@ -4037,17 +3806,6 @@
     "date_discovered": "2026-12-15T17:48:04.992627+00:00"
   },
   {
-    "id": 18775944,
-    "company_display": "IBM",
-    "title": "Internship - AI Performance on IBM Z (f/m/x)",
-    "location": "Ehningen, DE",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149477",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-15T19:11:16.831329+00:00"
-  },
-  {
     "id": 18776078,
     "company_display": "AbbVie",
     "title": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
@@ -4510,6 +4268,17 @@
     "date_discovered": "2026-12-17T11:12:19.006361+00:00"
   },
   {
+    "id": 18785953,
+    "company_display": "State Street",
+    "title": "State Street Product Team - Data Intelligence - Summer Internship 2027",
+    "location": "Boston, Massachusetts, USA",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-17T00:00:00+00:00",
+    "date_discovered": "2026-12-17T12:44:12.034033+00:00"
+  },
+  {
     "id": 18786058,
     "company_display": "Genentech",
     "title": "Research Intern - AAV engineering (Basel, 9-12 month)",
@@ -4719,17 +4488,6 @@
     "date_discovered": "2026-12-17T22:16:51.928816+00:00"
   },
   {
-    "id": 18789049,
-    "company_display": "Genentech",
-    "title": "Intern in AI for Genomics and Drug Safety (Basel, 10-12 Months)",
-    "location": "Basel",
-    "url": "https://roche.wd3.myworkdayjobs.com/en-US/roche-ext/job/Basel/Intern-in-AI-for-Genomics-and-Drug-Safety--Basel--10-12-Months-_202612-132275",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-17T23:11:53.594925+00:00",
-    "date_discovered": "2026-12-17T23:12:58.472883+00:00"
-  },
-  {
     "id": 18789257,
     "company_display": "Skyworks Solutions",
     "title": "Intern - Test Development Engineer",
@@ -4895,6 +4653,17 @@
     "date_discovered": "2026-12-18T16:18:55.217624+00:00"
   },
   {
+    "id": 18793084,
+    "company_display": "Activision",
+    "title": "2027 Summer Co-Ops - Data Analytics - Demonware (Vancouver)",
+    "location": "Vancouver, British Columbia, Canada",
+    "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-18T00:00:00+00:00",
+    "date_discovered": "2026-12-18T17:15:33.123796+00:00"
+  },
+  {
     "id": 18793120,
     "company_display": "Universal Music Group",
     "title": "Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program)",
@@ -4972,15 +4741,15 @@
     "date_discovered": "2026-12-18T18:41:18.999432+00:00"
   },
   {
-    "id": 18793479,
+    "id": 18793503,
     "company_display": "IBM",
-    "title": "Data Services Consultant Intern (May 2027 - 8 Months)",
+    "title": "AI & Automation Data Scientist Intern (May 2027 - 4 months)",
     "location": "Toronto, CA",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=148574",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149509",
     "skill_level": "intern",
     "country": "international",
     "updated_at": null,
-    "date_discovered": "2026-12-18T18:41:20.259190+00:00"
+    "date_discovered": "2026-12-18T18:41:21.858842+00:00"
   },
   {
     "id": 18793616,
@@ -5025,17 +4794,6 @@
     "country": "us",
     "updated_at": "2026-12-18T21:44:35.451774+00:00",
     "date_discovered": "2026-12-18T21:44:45.123500+00:00"
-  },
-  {
-    "id": 18795999,
-    "company_display": "IBM",
-    "title": "Associate SAP Data and Analytics Specialist \u2013 2027",
-    "location": "Bedford, CA",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149356",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-19T03:10:30.286996+00:00"
   },
   {
     "id": 18796005,
@@ -5522,17 +5280,6 @@
     "date_discovered": "2026-12-22T12:11:02.019888+00:00"
   },
   {
-    "id": 18807906,
-    "company_display": "GSK",
-    "title": "Internship - Applied Data Quality, Singapore (July to December 2027)",
-    "location": "Singapore",
-    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Singapore---Rochester-Park/Internship---Applied-Data-Quality--Singapore--July-to-December-2027-_454004-1/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-22T00:00:00+00:00",
-    "date_discovered": "2026-12-22T13:42:57.849524+00:00"
-  },
-  {
     "id": 18808305,
     "company_display": "ABB",
     "title": "Snowflake Data Platform Intern",
@@ -5918,6 +5665,39 @@
     "date_discovered": "2026-12-23T03:02:06.210937+00:00"
   },
   {
+    "id": 18811984,
+    "company_display": "TSMC",
+    "title": "German AI Document Editor Intern",
+    "location": "Taiwan",
+    "url": "https://careers.tsmc.com/en_US/careers/JobDetail?jobId=22913&source=External%2BCareer%2BSite",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T03:02:06.264112+00:00"
+  },
+  {
+    "id": 18811985,
+    "company_display": "TSMC",
+    "title": "Japanese AI Document Editor Intern",
+    "location": "Taiwan",
+    "url": "https://careers.tsmc.com/en_US/careers/JobDetail?jobId=22912&source=External%2BCareer%2BSite",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T03:02:06.268014+00:00"
+  },
+  {
+    "id": 18811987,
+    "company_display": "TSMC",
+    "title": "\u3010IT Internship Recruitment\u3011 2027 Poland Job Fair (AI/ML Intern)",
+    "location": "Taiwan",
+    "url": "https://careers.tsmc.com/en_US/careers/JobDetail?jobId=23012&source=External%2BCareer%2BSite",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T03:02:06.276116+00:00"
+  },
+  {
     "id": 18813042,
     "company_display": "Amazon",
     "title": "Software Dev Engineer Intern - Devices Team Shenzhen, Failure Analysis Team",
@@ -6224,5 +6004,38 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-24T19:48:26.023033+00:00"
+  },
+  {
+    "id": 18823521,
+    "company_display": "Amazon",
+    "title": "Business Analyst Intern",
+    "location": "Shanghai, CHN",
+    "url": "https://www.amazon.jobs/en/jobs/10637599/business-analyst-intern",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-25T03:47:29.990412+00:00"
+  },
+  {
+    "id": 18823588,
+    "company_display": "JLL",
+    "title": "Intern - Tech & AI Automation",
+    "location": "Gurugram, HR",
+    "url": "https://jll.wd1.myworkdayjobs.com/en-US/jllcareers/job/Gurugram-HR/Intern---Tech---AI-Automation_REQ557251",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-25T04:04:21.028652+00:00",
+    "date_discovered": "2026-12-25T04:06:36.477300+00:00"
+  },
+  {
+    "id": 18824391,
+    "company_display": "TikTok",
+    "title": "Data Science Project Intern (TikTok - Platform Responsibility) - 2027 Start",
+    "location": "Singapore",
+    "url": "https://lifeattiktok.com/search/7722836343227009333",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-25T10:03:47.035816+00:00"
   }
 ]
