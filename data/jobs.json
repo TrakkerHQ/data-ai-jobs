@@ -1,170 +1,5 @@
 [
   {
-    "id": 18663816,
-    "company_display": "Ingram Micro",
-    "title": "Master Data Internship (Full-time)",
-    "location": "Sofia, Bulgaria",
-    "url": "https://ingrammicro.wd5.myworkdayjobs.com/en-US/IngramMicro/job/Sofia-Bulgaria/Master-Data-Internship--Full-time-_R-118451",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-25T08:14:40.211518+00:00",
-    "date_discovered": "2026-11-25T08:14:41.091760+00:00"
-  },
-  {
-    "id": 18664195,
-    "company_display": "KRAFTON",
-    "title": "2027 \ud06c\ub798\ud504\ud1a4 AI FELLOWSHIP PROGRAM \ubaa8\uc9d1",
-    "location": "Seoul",
-    "url": "https://job-boards.greenhouse.io/krafton/jobs/8934573002",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-25T10:52:21+00:00",
-    "date_discovered": "2026-11-25T11:01:13.214882+00:00"
-  },
-  {
-    "id": 18664902,
-    "company_display": "Celestica",
-    "title": "Student Intern, Engineering Data Analytics",
-    "location": "Toronto",
-    "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-Data-Analytics-ON/1460684533/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-25T13:43:30.854200+00:00"
-  },
-  {
-    "id": 18664949,
-    "company_display": "M&T Bank",
-    "title": "2027 Technology Development Program - Software Engineering (AI & Engineering Platforms)",
-    "location": "Buffalo, NY",
-    "url": "https://mtb.wd5.myworkdayjobs.com/en-US/Campus/job/Buffalo-NY/XMLNAME-2027-Technology-Development-Program---Software-Engineering--AI---Engineering-Platforms-_R92449",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-25T13:47:16.298571+00:00",
-    "date_discovered": "2026-11-25T13:47:16.990780+00:00"
-  },
-  {
-    "id": 18665056,
-    "company_display": "Celestica",
-    "title": "Student Intern, Engineering AI Development",
-    "location": "Toronto",
-    "url": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-AI-Development-ON/1460691233/",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-25T14:13:30.053968+00:00"
-  },
-  {
-    "id": 18665111,
-    "company_display": "Regeneron",
-    "title": "2027 Summer Intern Data Privacy",
-    "location": "SLEEPY HOLLOW",
-    "url": "https://regeneron.wd1.myworkdayjobs.com/en-US/Careers/job/SLEEPY-HOLLOW/XMLNAME-2027-Summer-Intern-Data-Privacy_R53313",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-25T14:16:03.729160+00:00",
-    "date_discovered": "2026-11-25T14:16:15.640992+00:00"
-  },
-  {
-    "id": 18665188,
-    "company_display": "Eight-Sleep",
-    "title": "New Grad - Engineering (full-time)",
-    "location": "New York City",
-    "url": "https://jobs.ashbyhq.com/eightsleep/1ea47d9f-b325-4fbb-a59e-f13646ad092c",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-25T14:28:54.332000+00:00",
-    "date_discovered": "2026-11-25T14:37:11.054928+00:00"
-  },
-  {
-    "id": 18665749,
-    "company_display": "TikTok",
-    "title": "AI Reinforcement Training Mandarin Speaking Project Intern (TikTok Platform Responsibility) - 2027 Start",
-    "location": "Dublin",
-    "url": "https://lifeattiktok.com/search/7712095516906670341",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-25T16:10:08.686394+00:00"
-  },
-  {
-    "id": 18665750,
-    "company_display": "TikTok",
-    "title": "AI Reinforcement Training Finnish Speaking Project Intern (TikTok Platform Responsibility) - 2027 Start",
-    "location": "Dublin",
-    "url": "https://lifeattiktok.com/search/7712097473955957045",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-25T16:10:08.716614+00:00"
-  },
-  {
-    "id": 18665751,
-    "company_display": "TikTok",
-    "title": "AI Reinforcement Training, Dutch Speaking Project Intern (TikTok Platform Responsibility) - 2027 Start",
-    "location": "Dublin",
-    "url": "https://lifeattiktok.com/search/7712097759408916741",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-25T16:10:08.722636+00:00"
-  },
-  {
-    "id": 18665930,
-    "company_display": "SambaNova",
-    "title": "AI Performance Engineer Intern",
-    "location": "Austin, Texas, United States; San Jose, California, USA",
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271183004",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-25T16:32:08+00:00",
-    "date_discovered": "2026-11-25T16:35:51.105407+00:00"
-  },
-  {
-    "id": 18666263,
-    "company_display": "Marvell",
-    "title": "Applied AI/ML Research Scientist Intern",
-    "location": "Santa Clara, CA",
-    "url": "https://marvell.wd1.myworkdayjobs.com/en-US/MarvellCareers/job/Santa-Clara-CA/Applied-AI-ML-Research-Scientist-Intern_2603847-1",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-25T17:17:45.275957+00:00",
-    "date_discovered": "2026-11-25T17:17:45.765094+00:00"
-  },
-  {
-    "id": 18666726,
-    "company_display": "SambaNova",
-    "title": "Machine Learning Engineer Intern",
-    "location": "Austin, Texas, United States; San Jose, California, USA",
-    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-25T18:24:13+00:00",
-    "date_discovered": "2026-11-25T18:35:48.599193+00:00"
-  },
-  {
-    "id": 18667655,
-    "company_display": "Zoox",
-    "title": "Supply Chain AI Intern [Summer 2027]",
-    "location": "Foster City, CA",
-    "url": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-11-25T21:05:27.547683+00:00"
-  },
-  {
-    "id": 18668840,
-    "company_display": "Micron",
-    "title": "Intern \u2013 Yield Analysis & AI",
-    "location": "Fab 10N/X, Singapore",
-    "url": "https://micron.wd1.myworkdayjobs.com/en-US/External/job/Fab-10NX-Singapore/Intern---Yield-Analysis---AI_JR118367",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-26T00:37:00.360204+00:00",
-    "date_discovered": "2026-11-26T00:41:39.037271+00:00"
-  },
-  {
     "id": 18671221,
     "company_display": "Apple",
     "title": "Internship - 3D Scene Reconstruction Engineer",
@@ -196,17 +31,6 @@
     "country": "us",
     "updated_at": "2026-11-26T15:29:37+00:00",
     "date_discovered": "2026-11-26T15:36:08.187619+00:00"
-  },
-  {
-    "id": 18673279,
-    "company_display": "BCG",
-    "title": "AI Tech Associate (Graduates 2027) - Amsterdam | BCG Platinion",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://experiencedtalent.bcg.com/careerhub/explore/jobs/790298935001?post_onboarding_pid=790298935001&amp;show_apply=1&amp;profile_type=candidate&amp;customredirect=1&utm_source=Phenom",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-26T00:00:00+00:00",
-    "date_discovered": "2026-11-26T17:16:50.885516+00:00"
   },
   {
     "id": 18673574,
@@ -3806,6 +3630,17 @@
     "date_discovered": "2026-12-15T17:48:04.992627+00:00"
   },
   {
+    "id": 18775944,
+    "company_display": "IBM",
+    "title": "Internship - AI Performance on IBM Z (f/m/x)",
+    "location": "Ehningen, DE",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149477",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-15T19:11:16.831329+00:00"
+  },
+  {
     "id": 18776078,
     "company_display": "AbbVie",
     "title": "2027 Global Patient Safety Advanced Capabilities & AI Acceleration Intern",
@@ -4653,17 +4488,6 @@
     "date_discovered": "2026-12-18T16:18:55.217624+00:00"
   },
   {
-    "id": 18793084,
-    "company_display": "Activision",
-    "title": "2027 Summer Co-Ops - Data Analytics - Demonware (Vancouver)",
-    "location": "Vancouver, British Columbia, Canada",
-    "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-18T00:00:00+00:00",
-    "date_discovered": "2026-12-18T17:15:33.123796+00:00"
-  },
-  {
     "id": 18793120,
     "company_display": "Universal Music Group",
     "title": "Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program)",
@@ -4741,6 +4565,17 @@
     "date_discovered": "2026-12-18T18:41:18.999432+00:00"
   },
   {
+    "id": 18793479,
+    "company_display": "IBM",
+    "title": "Data Services Consultant Intern (May 2027 - 8 Months)",
+    "location": "Toronto, CA",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=148574",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-18T18:41:20.259190+00:00"
+  },
+  {
     "id": 18793503,
     "company_display": "IBM",
     "title": "AI & Automation Data Scientist Intern (May 2027 - 4 months)",
@@ -4796,6 +4631,17 @@
     "date_discovered": "2026-12-18T21:44:45.123500+00:00"
   },
   {
+    "id": 18795999,
+    "company_display": "IBM",
+    "title": "Associate SAP Data and Analytics Specialist \u2013 2027",
+    "location": "Bedford, CA",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149356",
+    "skill_level": "entry",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-19T03:10:30.286996+00:00"
+  },
+  {
     "id": 18796005,
     "company_display": "IBM",
     "title": "Associate SAP AI and Process Automation Specialist \u2013 2027",
@@ -4838,17 +4684,6 @@
     "country": "us",
     "updated_at": "2026-12-19T05:43:59.506555+00:00",
     "date_discovered": "2026-12-19T05:44:11.320071+00:00"
-  },
-  {
-    "id": 18797918,
-    "company_display": "IBM",
-    "title": "Associate Data Engineer \u2013 Data Integration \u2013 2027",
-    "location": "Calgary, CA",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=148099",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-19T22:11:18.568073+00:00"
   },
   {
     "id": 18798724,
@@ -5280,6 +5115,28 @@
     "date_discovered": "2026-12-22T12:11:02.019888+00:00"
   },
   {
+    "id": 18807905,
+    "company_display": "GSK",
+    "title": "Internship - International Simplification and AI, Singapore (July to December 2027)",
+    "location": "Singapore",
+    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Singapore---Rochester-Park/Internship---International-Simplification-and-AI--Singapore--July-to-December-2027-_453970-1/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-22T00:00:00+00:00",
+    "date_discovered": "2026-12-22T13:42:57.842225+00:00"
+  },
+  {
+    "id": 18807906,
+    "company_display": "GSK",
+    "title": "Internship - Applied Data Quality, Singapore (July to December 2027)",
+    "location": "Singapore",
+    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Singapore---Rochester-Park/Internship---Applied-Data-Quality--Singapore--July-to-December-2027-_454004-1/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-22T00:00:00+00:00",
+    "date_discovered": "2026-12-22T13:42:57.849524+00:00"
+  },
+  {
     "id": 18808305,
     "company_display": "ABB",
     "title": "Snowflake Data Platform Intern",
@@ -5665,17 +5522,6 @@
     "date_discovered": "2026-12-23T03:02:06.210937+00:00"
   },
   {
-    "id": 18811984,
-    "company_display": "TSMC",
-    "title": "German AI Document Editor Intern",
-    "location": "Taiwan",
-    "url": "https://careers.tsmc.com/en_US/careers/JobDetail?jobId=22913&source=External%2BCareer%2BSite",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-23T03:02:06.264112+00:00"
-  },
-  {
     "id": 18811985,
     "company_display": "TSMC",
     "title": "Japanese AI Document Editor Intern",
@@ -5707,17 +5553,6 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-12-23T09:13:23.054244+00:00"
-  },
-  {
-    "id": 18813349,
-    "company_display": "IBM",
-    "title": "Data Scientist-Advanced Analytics Intern",
-    "location": "PETALING JAYA, MY",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=150810",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-12-23T12:06:58.383444+00:00"
   },
   {
     "id": 18814013,
@@ -6037,5 +5872,16 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-12-25T10:03:47.035816+00:00"
+  },
+  {
+    "id": 18829864,
+    "company_display": "Nokia",
+    "title": "AI-Driven Automation of the Access Network Dashboard \u2013 Internship Morocco PFE",
+    "location": "Morocco",
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42721",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-26T00:00:00+00:00",
+    "date_discovered": "2026-12-26T11:47:52.308627+00:00"
   }
 ]
