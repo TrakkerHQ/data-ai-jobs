@@ -1,71 +1,5 @@
 [
   {
-    "id": 18671221,
-    "company_display": "Apple",
-    "title": "Internship - 3D Scene Reconstruction Engineer",
-    "location": "Germany",
-    "url": "https://jobs.apple.com/en-us/details/200696618/internship-3d-scene-reconstruction-engineer?team=STDNT",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-26T10:09:59.474000+00:00",
-    "date_discovered": "2026-11-26T11:02:17.779341+00:00"
-  },
-  {
-    "id": 18671670,
-    "company_display": "KLA",
-    "title": "AI/ML Engineer (Internship)",
-    "location": "Singapore",
-    "url": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Singapore-Singapore/AI-ML-Engineer--Internship-_2643698",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-26T12:44:29.486929+00:00",
-    "date_discovered": "2026-11-26T12:44:39.417117+00:00"
-  },
-  {
-    "id": 18672660,
-    "company_display": "Lucid Motors",
-    "title": "Business Analyst Intern",
-    "location": "Amsterdam, NH",
-    "url": "https://lucidmotors.com/careers/search/5306854007?gh_jid=5306854007",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-26T15:29:37+00:00",
-    "date_discovered": "2026-11-26T15:36:08.187619+00:00"
-  },
-  {
-    "id": 18673574,
-    "company_display": "Hpe",
-    "title": "Enterprise Architect Intern",
-    "location": "Winnersh, Berkshire, United Kingdom",
-    "url": "https://hpe.wd5.myworkdayjobs.com/en-US/Jobsathpe/job/Winnersh-Berkshire-United-Kingdom/Enterprise-Architect-Intern_1216773",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-26T18:07:06.242795+00:00",
-    "date_discovered": "2026-11-26T18:13:19.405439+00:00"
-  },
-  {
-    "id": 18673752,
-    "company_display": "Microsoft",
-    "title": "Applied Scientist Student Worker",
-    "location": "Serbia, Belgrade",
-    "url": "https://apply.careers.microsoft.com/careers/job/1970393557073166",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": null,
-    "date_discovered": "2026-11-26T18:45:27.943567+00:00"
-  },
-  {
-    "id": 18675814,
-    "company_display": "Thermofisher",
-    "title": "IT Intern",
-    "location": "Bangalore, Karn\u0101taka, India",
-    "url": "https://thermofisher.wd5.myworkdayjobs.com/ThermoFisherCareers/job/Bangalore-India/IT-Intern_R-01372821/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-27T00:00:00+00:00",
-    "date_discovered": "2026-11-27T00:18:42.191803+00:00"
-  },
-  {
     "id": 18676497,
     "company_display": "ExxonMobil",
     "title": "2027 Campus Hire - Trading Developer",
@@ -3762,17 +3696,6 @@
     "date_discovered": "2026-12-16T10:07:40.503124+00:00"
   },
   {
-    "id": 18779812,
-    "company_display": "Marsh McLennan",
-    "title": "Intern - AI Research and Development Analyst",
-    "location": "Kuala Lumpur, Selangor, Malaysia",
-    "url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Kuala-Lumpur---Corporate/Intern---AI-Research-and-Development-Analyst_R_375598/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-16T00:00:00+00:00",
-    "date_discovered": "2026-12-16T11:11:51.302382+00:00"
-  },
-  {
     "id": 18779858,
     "company_display": "Nokia",
     "title": "AI Driven Networks - PFE Internship Morocco",
@@ -4444,17 +4367,6 @@
     "date_discovered": "2026-12-18T15:38:07.669997+00:00"
   },
   {
-    "id": 18792613,
-    "company_display": "Disney",
-    "title": "AI Software Engineering Intern, Orlando, FL, Summer 2027",
-    "location": "Orlando, Florida, USA",
-    "url": "https://join.disneycareers.com/global/en/job/10166370",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-18T15:32:36+00:00",
-    "date_discovered": "2026-12-18T15:46:49.115018+00:00"
-  },
-  {
     "id": 18792744,
     "company_display": "Visa",
     "title": "Consulting & Analytics Intern",
@@ -4631,6 +4543,17 @@
     "date_discovered": "2026-12-18T21:44:45.123500+00:00"
   },
   {
+    "id": 18795979,
+    "company_display": "IBM",
+    "title": "Intern SAP AI and Process Automation Specialist \u2013 2027",
+    "location": "Bedford, CA",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=146962",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-19T03:10:29.662806+00:00"
+  },
+  {
     "id": 18795999,
     "company_display": "IBM",
     "title": "Associate SAP Data and Analytics Specialist \u2013 2027",
@@ -4686,6 +4609,17 @@
     "date_discovered": "2026-12-19T05:44:11.320071+00:00"
   },
   {
+    "id": 18797918,
+    "company_display": "IBM",
+    "title": "Associate Data Engineer \u2013 Data Integration \u2013 2027",
+    "location": "Calgary, CA",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=148099",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-19T22:11:18.568073+00:00"
+  },
+  {
     "id": 18798724,
     "company_display": "Gartner",
     "title": "Associate Data Analyst",
@@ -4706,28 +4640,6 @@
     "country": "us",
     "updated_at": "2026-12-20T21:33:57.268000+00:00",
     "date_discovered": "2026-12-20T22:07:52.928922+00:00"
-  },
-  {
-    "id": 18800579,
-    "company_display": "Raytheon",
-    "title": "Cyber/Electromagnetic Warfare Research Engineer \u2013 Summer 2027 Graduate Intern (Onsite)",
-    "location": "US-MA-CAMBRIDGE-BBN05 ~ 10 & 50 Moulton St ~ MOULTON B5",
-    "url": "https://globalhr.wd5.myworkdayjobs.com/en-US/REC_RTX_Ext_Gateway/job/US-MA-CAMBRIDGE-BBN05--10--50-Moulton-St--MOULTON-B5/Cyber-Electromagnetic-Warfare-Research-Engineer---Summer-2027-Graduate-Intern--Onsite-_01892619",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-21T02:37:29.255540+00:00",
-    "date_discovered": "2026-12-21T02:41:13.420362+00:00"
-  },
-  {
-    "id": 18800748,
-    "company_display": "GE Vernova",
-    "title": "Research Intern - Electrical Systems",
-    "location": "Bengaluru",
-    "url": "https://gevernova.wd5.myworkdayjobs.com/en-US/Vernova_ExternalSite/job/Bengaluru/Research-Intern---Electrical-Systems_R5053913-1",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-21T04:01:32.730658+00:00",
-    "date_discovered": "2026-12-21T04:05:23.641359+00:00"
   },
   {
     "id": 18801437,
@@ -4838,6 +4750,17 @@
     "country": "international",
     "updated_at": "2026-12-21T14:41:27.022340+00:00",
     "date_discovered": "2026-12-21T14:42:14.146120+00:00"
+  },
+  {
+    "id": 18802703,
+    "company_display": "IBM",
+    "title": "Data Engineering Internship",
+    "location": "Casablanca, MA",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149636",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-21T15:10:09.805137+00:00"
   },
   {
     "id": 18802735,
@@ -5113,17 +5036,6 @@
     "country": "international",
     "updated_at": "2026-12-22T12:10:59.985068+00:00",
     "date_discovered": "2026-12-22T12:11:02.019888+00:00"
-  },
-  {
-    "id": 18807905,
-    "company_display": "GSK",
-    "title": "Internship - International Simplification and AI, Singapore (July to December 2027)",
-    "location": "Singapore",
-    "url": "https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Singapore---Rochester-Park/Internship---International-Simplification-and-AI--Singapore--July-to-December-2027-_453970-1/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-22T00:00:00+00:00",
-    "date_discovered": "2026-12-22T13:42:57.842225+00:00"
   },
   {
     "id": 18807906,
@@ -5555,6 +5467,17 @@
     "date_discovered": "2026-12-23T09:13:23.054244+00:00"
   },
   {
+    "id": 18813349,
+    "company_display": "IBM",
+    "title": "Data Scientist-Advanced Analytics Intern",
+    "location": "PETALING JAYA, MY",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=150810",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T12:06:58.383444+00:00"
+  },
+  {
     "id": 18814013,
     "company_display": "Ing",
     "title": "Internship Model Validation, Agentic AI & Data Science Research",
@@ -5751,17 +5674,6 @@
     "country": "international",
     "updated_at": "2026-12-24T00:00:00+00:00",
     "date_discovered": "2026-12-24T04:07:57.097135+00:00"
-  },
-  {
-    "id": 18818447,
-    "company_display": "IBM",
-    "title": "Data Engineering Internship",
-    "location": "Casablanca, MA",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149642",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-24T06:06:56.417313+00:00"
   },
   {
     "id": 18818839,
