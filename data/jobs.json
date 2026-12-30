@@ -4092,17 +4092,6 @@
     "date_discovered": "2026-12-17T19:10:09.312838+00:00"
   },
   {
-    "id": 18788219,
-    "company_display": "NRG Energy",
-    "title": "Market Risk Intern",
-    "location": "Princeton, NJ",
-    "url": "https://careers.nrgenergy.com/nrg/job/Princeton-Market-Risk-Intern-NJ-08540/1459685700/",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-17T20:11:50.586645+00:00"
-  },
-  {
     "id": 18788222,
     "company_display": "Dominion Energy",
     "title": "Intern - Data Platform Engineering",
@@ -4290,17 +4279,6 @@
     "date_discovered": "2026-12-18T16:18:55.217624+00:00"
   },
   {
-    "id": 18793084,
-    "company_display": "Activision",
-    "title": "2027 Summer Co-Ops - Data Analytics - Demonware (Vancouver)",
-    "location": "Vancouver, British Columbia, Canada",
-    "url": "https://xboxgaming.wd1.myworkdayjobs.com/External/job/Vancouver/XMLNAME-2027-Summer-Co-Ops---Data-Analytics---Demonware--Vancouver-_R028406/apply",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-18T00:00:00+00:00",
-    "date_discovered": "2026-12-18T17:15:33.123796+00:00"
-  },
-  {
     "id": 18793120,
     "company_display": "Universal Music Group",
     "title": "Universal Music Group 2027 Summer Internship Program: Global Technology (Graduate Student Program)",
@@ -4378,15 +4356,15 @@
     "date_discovered": "2026-12-18T18:41:18.999432+00:00"
   },
   {
-    "id": 18793479,
+    "id": 18793503,
     "company_display": "IBM",
-    "title": "Data Services Consultant Intern (May 2027 - 8 Months)",
+    "title": "AI & Automation Data Scientist Intern (May 2027 - 4 months)",
     "location": "Toronto, CA",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=148574",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=149509",
     "skill_level": "intern",
     "country": "international",
     "updated_at": null,
-    "date_discovered": "2026-12-18T18:41:20.259190+00:00"
+    "date_discovered": "2026-12-18T18:41:21.858842+00:00"
   },
   {
     "id": 18793616,
@@ -4420,28 +4398,6 @@
     "country": "remote",
     "updated_at": "2026-12-18T19:44:42.149204+00:00",
     "date_discovered": "2026-12-18T19:45:01.181706+00:00"
-  },
-  {
-    "id": 18794533,
-    "company_display": "Santander",
-    "title": "2027 Data & Analytics Summer Intern",
-    "location": "Boston",
-    "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/Boston/XMLNAME-2027-Data---Analytics-Summer-Intern_Req1642833",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-18T21:44:35.451774+00:00",
-    "date_discovered": "2026-12-18T21:44:45.123500+00:00"
-  },
-  {
-    "id": 18795979,
-    "company_display": "IBM",
-    "title": "Intern SAP AI and Process Automation Specialist \u2013 2027",
-    "location": "Bedford, CA",
-    "url": "https://careers.ibm.com/careers/JobDetail?jobId=146962",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-19T03:10:29.662806+00:00"
   },
   {
     "id": 18795999,
@@ -5159,17 +5115,6 @@
     "date_discovered": "2026-12-23T02:21:22.118326+00:00"
   },
   {
-    "id": 18811721,
-    "company_display": "PwC",
-    "title": "Intern - Risk Services, Data & Analytics (D&A)",
-    "location": "Kuala Lumpur",
-    "url": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Kuala-Lumpur/Intern---Risk-Services--Data---Analytics--D-A-_782113WD",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-23T02:17:54.221488+00:00",
-    "date_discovered": "2026-12-23T02:25:36.072070+00:00"
-  },
-  {
     "id": 18811825,
     "company_display": "GM",
     "title": "2027 Summer Intern \u2013 Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)",
@@ -5311,6 +5256,17 @@
     "country": "international",
     "updated_at": null,
     "date_discovered": "2026-12-23T03:02:06.268014+00:00"
+  },
+  {
+    "id": 18811987,
+    "company_display": "TSMC",
+    "title": "\u3010IT Internship Recruitment\u3011 2027 Poland Job Fair (AI/ML Intern)",
+    "location": "Taiwan",
+    "url": "https://careers.tsmc.com/en_US/careers/JobDetail?jobId=23012&source=External%2BCareer%2BSite",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-23T03:02:06.276116+00:00"
   },
   {
     "id": 18813042,
@@ -5720,17 +5676,6 @@
     "date_discovered": "2026-12-28T14:53:50.092821+00:00"
   },
   {
-    "id": 18835896,
-    "company_display": "Intel",
-    "title": "AI Software Engineering Summer Intern",
-    "location": "USA, Arizona, Phoenix",
-    "url": "https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-12-28T15:44:30.495662+00:00",
-    "date_discovered": "2026-12-28T15:44:47.279570+00:00"
-  },
-  {
     "id": 18836392,
     "company_display": "Amazon",
     "title": "Economics Apprentice, Amazon Economics",
@@ -5773,5 +5718,159 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-12-29T00:12:01.132313+00:00"
+  },
+  {
+    "id": 18839741,
+    "company_display": "Diageo",
+    "title": "Junior Manage GT Stock In Trade Data role",
+    "location": "Bangalore, India",
+    "url": "https://diageo.wd3.myworkdayjobs.com/en-US/Diageo_Careers/job/Bangalore-India/Junior-Manage-GT-Stock-In-Trade-Data-role_JR1133834-1",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-29T05:12:47.653976+00:00",
+    "date_discovered": "2026-12-29T05:12:48.267855+00:00"
+  },
+  {
+    "id": 18840432,
+    "company_display": "Infineon",
+    "title": "Internship - Data Engineering & Analytics",
+    "location": "Singapore",
+    "url": "https://jobs.infineon.com/careers/job/563808972683487",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T10:16:32.604954+00:00"
+  },
+  {
+    "id": 18840433,
+    "company_display": "Iqvia",
+    "title": "Trainee \u2013 Data Production DV",
+    "location": "Kathmandu, Nepal",
+    "url": "https://iqvia.wd1.myworkdayjobs.com/en-US/IQVIA/job/Kathmandu-Nepal/Trainee---Data-Production-DV_R1583638",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-29T11:02:39.271463+00:00",
+    "date_discovered": "2026-12-29T11:04:31.604049+00:00"
+  },
+  {
+    "id": 18840583,
+    "company_display": "Prudential",
+    "title": "PGIM | Real Estate Private Equity Risk & Data Intern",
+    "location": "Luxembourg City, Luxembourg",
+    "url": "https://pru.wd5.myworkdayjobs.com/en-US/careers/job/Luxembourg-City-Luxembourg/PGIM---Real-Estate-Private-Equity-Risk---Data-Intern_R-125692-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T11:13:30.269264+00:00",
+    "date_discovered": "2026-12-29T11:13:37.550373+00:00"
+  },
+  {
+    "id": 18840714,
+    "company_display": "Fox",
+    "title": "Apprentice - AI-Enabled Software Quality & Delivery Engineering",
+    "location": "IND-KA-Bengaluru",
+    "url": "https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/IND-KA-Bengaluru/Apprentice---AI-Enabled-Software-Quality---Delivery-Engineering_R50034773",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T12:11:49.111522+00:00",
+    "date_discovered": "2026-12-29T12:11:49.603127+00:00"
+  },
+  {
+    "id": 18841025,
+    "company_display": "Qualcomm",
+    "title": "FY27 Intern - AI Research Intern, Hod Hasharon, Israel",
+    "location": "Hod Hasharon, Haifa District, Israel",
+    "url": "https://careers.qualcomm.com/careers/job/446723031153",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T13:45:10.424592+00:00"
+  },
+  {
+    "id": 18841559,
+    "company_display": "Relx",
+    "title": "Data Analyst I",
+    "location": "Manila",
+    "url": "https://relx.wd3.myworkdayjobs.com/en-US/relx/job/Manila/Data-Analyst-I_R122632",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-29T15:42:05.263032+00:00",
+    "date_discovered": "2026-12-29T15:43:01.378037+00:00"
+  },
+  {
+    "id": 18841766,
+    "company_display": "Bmo",
+    "title": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
+    "location": "Chicago, IL, USA",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860-2",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-29T16:13:39.723786+00:00",
+    "date_discovered": "2026-12-29T16:14:11.330429+00:00"
+  },
+  {
+    "id": 18841877,
+    "company_display": "Bmo",
+    "title": "Data Science Analyst - Audit AI & Analytics (New or Recent Graduate Opportunity) Immediate Start Date",
+    "location": "Toronto, ON, CAN",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date_R260035130",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-29T16:43:56.977022+00:00",
+    "date_discovered": "2026-12-29T16:44:27.363825+00:00"
+  },
+  {
+    "id": 18841881,
+    "company_display": "Bmo",
+    "title": "Data Science Analyst - Audit AI & Analytics, Summer 2027 (Co-op/Internship) - 4 Months",
+    "location": "Toronto, ON, CAN",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--Summer-2027--Co-op-Internship----4-Months_R260032932-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T16:43:57.150409+00:00",
+    "date_discovered": "2026-12-29T16:44:27.898560+00:00"
+  },
+  {
+    "id": 18841883,
+    "company_display": "Bmo",
+    "title": "Data Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
+    "location": "Toronto, ON, CAN",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Analyst--Summer-2027--Co-op-Internship----4-Months_R260032930-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-29T16:43:57.178281+00:00",
+    "date_discovered": "2026-12-29T16:44:27.969952+00:00"
+  },
+  {
+    "id": 18842037,
+    "company_display": "Bmo",
+    "title": "Data Science Analyst - Audit AI & Analytics (New or Recent Graduate Opportunity) Immediate Start Date - 1 year Contract",
+    "location": "Toronto, ON, CAN",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Science-Analyst---Audit-AI---Analytics--New-or-Recent-Graduate-Opportunity--Immediate-Start-Date---1-year-Contract_R260035132-1",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-29T17:13:57.397890+00:00",
+    "date_discovered": "2026-12-29T17:14:20.583655+00:00"
+  },
+  {
+    "id": 18842513,
+    "company_display": "IBM",
+    "title": "Data Engineer-Data Platforms-Databricks Internships",
+    "location": "Giza, EG",
+    "url": "https://careers.ibm.com/careers/JobDetail?jobId=151425",
+    "skill_level": "intern",
+    "country": null,
+    "updated_at": null,
+    "date_discovered": "2026-12-29T19:12:10.231545+00:00"
+  },
+  {
+    "id": 18842603,
+    "company_display": "Qualcomm",
+    "title": "Qualcomm Government Technologies (QGOV) Machine Learning & Artificial Intelligence (ML/AI)Internship \u2013 Summer 2027 (San Diego or Boulder) | US CITIZENSHIP REQUIRED",
+    "location": "San Diego, California, USA",
+    "url": "https://careers.qualcomm.com/careers/job/446723037891",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-29T19:44:11.997970+00:00"
   }
 ]
